@@ -8,13 +8,13 @@
 
 ### 📌 Pin
 
-[![Readme Card](https://github-readme-stats-fast.vercel.app/api/pin/?username=Pranesh-2005&repo=github-readme-stats&theme=react)](https://github.com/Pranesh-2005/github-readme-stats)
+[![Readme Card](https://github-readme-stats-fast.vercel.app/api/pin/?username=Siho-ily&repo=TallyCat&theme=react)](https://github.com/Siho-ily/TallyCat)
 
 ---
 
 ### 🍀 Card
 
-[![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Siho-ily&locale=kr&theme=react&layout=donut)](https://github.com/Pranesh-2005/github-readme-stats)
+![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Siho-ily&locale=kr&theme=react&layout=donut)
 ![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=Siho-ily&locale=kr&theme=react)
 
 ---
